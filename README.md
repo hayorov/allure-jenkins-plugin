@@ -1,24 +1,31 @@
-## Allure Jenkins Plugin
+# Allure Jenkins Plugin
 
-Плагин, анализирующий allure-отчеты в Jenkins. 
+[![release](https://img.shields.io/github/v/release/jenkinsci/allure-plugin?style=flat)](https://github.com/jenkinsci/allure-plugin/releases/latest)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/jenkinsci/allure-plugin/build.yml?branch=master&style=flat)](https://github.com/jenkinsci/allure-plugin/actions/workflows/build.yml?query=branch%3Amaster)
 
-Для использования нужно добавить в джобу Post-build action `Publish Allure Tests Report`, в котором указать директорию с xml-данными для отчетов.
+> This repository contains the source code of the Allure plugin for Jenkins.
 
-После запуска джобы в билде появится ссылка `Allure Report`, указывающая на отчет для этого билда, а в джобе -- ссылка `Latest Allure Test Report`, указывающая на отчет последнего запуска.
+[<img src="https://allurereport.org/public/img/allure-report.svg" height="85px" alt="Allure Report logo" align="right" />](https://allurereport.org "Allure Report")
 
-Для генерации собственно xml-отчетов в джобе можно использовать адаптеры для тестов -- например, [allure-python](https://github.yandex-team.ru/allure/allure-python) или [allure-java](https://github.yandex-team.ru/allure/allure-java).
+- Learn more about Allure Report at [https://allurereport.org](https://allurereport.org)
+- 📚 [Documentation](https://allurereport.org/docs/) – discover official documentation for Allure Report
+- ❓ [Questions and Support](https://github.com/orgs/allure-framework/discussions/categories/questions-support) – get help from the team and community
+- 📢 [Official announcements](https://github.com/orgs/allure-framework/discussions/categories/announcements) –  stay updated with our latest news and updates
+- 💬 [General Discussion](https://github.com/orgs/allure-framework/discussions/categories/general-discussion) – engage in casual conversations, share insights and ideas with the community
+- 🖥️ [Live Demo](https://demo.allurereport.org/) — explore a live example of Allure Report in action
 
+## Getting Started
 
-How to make & install
+This plugin allows you to create Allure reports as part of your Jenkins builds. You can then view the generated report directly in Jenkins or download it to your machine.
 
-Требуется:
-Maven
-Java 1.7*
+To learn more, please visit [the official documentation](https://allurereport.org/docs/integrations-jenkins/).
 
-1. git clone allure-jenkins-plugin
-2. cd ./allure-jenkins-plugin && mvn package
-3. cp allure-jenkins-plugin/target/allure-jenkins-plugin.hpi $JENKINS_HOME/plugins/
-4. touch $JENKINS_HOME/plugins/allure-jenkins-plugin.hpi.pinned
-5. restart jenkins service
+## Useful links
 
-* также на хосте с Jenkins.
+* [Issues](https://github.com/jenkinsci/allure-plugin/issues?labels=&milestone=&page=1&state=open)
+* [Releases](https://github.com/jenkinsci/allure-plugin/releases)
+
+## Contact us
+
+* Mailing list: [allure@qameta.io](mailto:allure@qameta.io)
+* StackOverflow tag: [Allure](http://stackoverflow.com/questions/tagged/allure)
